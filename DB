@@ -1,0 +1,56 @@
+# 🌱 TechAgro-Solutions
+
+**Equipo:** [Agrega aquí los nombres de los integrantes]
+
+**Idea:**  
+TechAgro-Solutions es una plataforma web que facilita la comunicación y comercialización entre productores agrícolas, especialmente de cacao, y compradores. Busca mejorar la gestión de ventas y fortalecer las redes rurales mediante herramientas digitales.
+
+**Usuario objetivo:**  
+Productores agrícolas, asociaciones campesinas, compradores locales y regionales.
+
+**Problema que resuelve:**  
+Muchos productores tienen dificultades para vender sus productos de manera directa, organizar pedidos y acceder a mercados justos. La plataforma busca reducir intermediarios y mejorar la eficiencia en la comercialización.
+
+---
+
+## 📄 Páginas principales que imaginamos:
+- Página de inicio  
+- Registro e inicio de sesión de usuarios  
+- Publicación de productos agrícolas  
+- Listado de productos disponibles  
+- Gestión de pedidos  
+- Perfil de usuario  
+
+---
+
+## 💻 Tecnologías propuestas:
+
+- **Frontend:** HTML5, CSS, Bootstrap, JavaScript  
+- **Backend:** Node.js  
+- **Base de datos:** MySQL  
+
+---
+
+## 👥 Distribución de roles
+
+### 🧑‍💻 Tech Lead / Git
+- Gestiona el repositorio  
+- Aprueba cambios (pull request)  
+- Organiza ramas  
+
+### 🎨 Frontend
+- Diseño de la interfaz  
+- Desarrollo visual  
+
+### ⚙️ Backend
+- Lógica del sistema  
+- Conexión con base de datos  
+
+### 🗄️ Base de Datos
+- Diseño y gestión de datos  
+
+### 📝 Documentación
+- README e informes  
+
+### 🚀 DevOps
+- Despliegue del sistema
